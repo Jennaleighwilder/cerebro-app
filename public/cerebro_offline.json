@@ -2102,8 +2102,8 @@
     "ucdp_conflicts": 61
   },
   "system": {
-    "export_ts": 1795456400,
-    "freshness_sec": 23828722,
+    "export_ts": 1796064986,
+    "freshness_sec": 24437308,
     "data_source": "PRIMARY",
     "backup_active": false,
     "confidence_pct": 95,
@@ -2116,7 +2116,7 @@
       "anomaly_score": 41.8,
       "validation_ok": true,
       "suppress_display": false,
-      "timestamp": 1795456400
+      "timestamp": 1796064986
     },
     "deep_sources": {
       "glopop_s": {
@@ -2185,5 +2185,5 @@
     "next_update_min": 4
   },
   "offline": true,
-  "export_ts": 1795456400
+  "export_ts": 1796064986
 }
