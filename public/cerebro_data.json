@@ -182,8 +182,8 @@
     "ucdp_conflicts": 61
   },
   "system": {
-    "export_ts": 1797864699,
-    "freshness_sec": 26237021,
+    "export_ts": 1798474258,
+    "freshness_sec": 26846580,
     "data_source": "PRIMARY",
     "backup_active": false,
     "confidence_pct": 95,
@@ -196,7 +196,7 @@
       "anomaly_score": 41.8,
       "validation_ok": true,
       "suppress_display": false,
-      "timestamp": 1797864699
+      "timestamp": 1798474258
     },
     "deep_sources": {
       "glopop_s": {
